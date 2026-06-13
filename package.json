@@ -5,10 +5,10 @@
   "main": "handler.js",
   "dependencies": {
     "request": "^2.85.0",
-    "sharp": "^0.20.1"
+    "sharp": "^0.32.6"
   },
   "devDependencies": {
-    "serverless-offline": "^3.20.3"
+    "serverless-offline": "^8.1.0"
   },
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
